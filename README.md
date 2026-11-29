@@ -37,6 +37,12 @@ Highlights:
 - English and Simplified Chinese interfaces and documentation
 - Automated tests, reproducible builds, privacy documentation, and security guidance
 
+## Research highlight
+
+### [Acute Response Tail Index (ARTI)](https://github.com/chessyuan/ARTI-singlecell-tail-benchmark)
+
+A single-cell chemical-perturbation project studying response-distribution heterogeneity beyond population-average metrics, with replicate analysis, external validation, and an explicit negative test of long-term persister prediction.
+
 ## Engineering principles
 
 1. **Useful beats flashy.** The result should solve a real problem end to end.
