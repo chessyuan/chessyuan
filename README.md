@@ -37,8 +37,15 @@ Highlights:
 - English and Simplified Chinese interfaces and documentation
 - Automated tests, reproducible builds, privacy documentation, and security guidance
 
-## Engineering principles
+## Research highlight
 
+### [Single-cell response dispersion benchmark](https://github.com/chessyuan/ARTI-singlecell-tail-benchmark)
+
+A source-pinned, retrospective benchmark comparing a candidate single-cell response-tail statistic with simpler dispersion and pseudobulk metrics across Tahoe-100M and SciPlex2. The main finding is deliberately negative: Tail95 did not outperform simpler metrics in cross-plate reproducibility or grouped out-of-fold prediction.
+
+[Methods and results](https://github.com/chessyuan/ARTI-singlecell-tail-benchmark/blob/main/docs/RESULTS.md) ? [v2.0.0 release](https://github.com/chessyuan/ARTI-singlecell-tail-benchmark/releases/tag/v2.0.0)
+
+## Engineering principles
 1. **Useful beats flashy.** The result should solve a real problem end to end.
 2. **Privacy is architecture.** Sensitive data should have a clear boundary and the smallest possible exposure.
 3. **Verification is part of delivery.** A process running is not the same as a feature working.
