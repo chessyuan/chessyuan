@@ -6,7 +6,7 @@
 
 I turn everyday friction into focused, documented, and testable software.
 
-[Featured project](#featured-project) · [What I build](#what-i-build) · [中文简介](#中文简介)
+[Personal website](https://chessyuan.com/) · [Featured project](#featured-project) · [What I build](#what-i-build) · [中文简介](#中文简介)
 
 </div>
 
